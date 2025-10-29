@@ -80,7 +80,7 @@ pip install esm
 ## 1.4 Install DSCA-HLAII
 
 ```
-git clone git@github.com:chrisyu2002/DSCA-HLAII.git
+git clone git@github.com:cokeyk/DSCA-HLAII.git
 ```
 
 
@@ -139,7 +139,7 @@ If you want to retrain based on your private dataset, find the original DSCA-HLA
 
 # 3 Problem feedback
 
-If you have questions on how to use DSCA-HLAII, feel free to raise questions in the \[discussions section](https://github.com/chrisyu2002/DSCA-HLAII/discussions). If you identify any potential bugs, feel free to raise them in the \[issuetracker](https://github.com/chrisyu2002/DSCA-HLAII/issues).
+If you have questions on how to use DSCA-HLAII, feel free to raise questions in the \[discussions section](https://github.com/cokeyk/DSCA-HLAII/discussions). If you identify any potential bugs, feel free to raise them in the \[issuetracker](https://github.com/cokeyk/DSCA-HLAII/issues).
 
 
 
